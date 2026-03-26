@@ -61,5 +61,3 @@ module unpack_tx(
   end
 
 endmodule
-
-changed indexed method to shift register method still with same functionalities
